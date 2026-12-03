@@ -1,6 +1,9 @@
 // The One Percent Excuse — make.fun bounty u-pad1221-the-one-percent-excuse-81abf91a
 // A program that writes exactly one line to $MAKEFUN_OUTPUT_DIR/entry.txt:
 // the excuse a laptop gives as it dies at one percent battery.
+// Output gate: entry.txt must hold exactly this one 140-character line
+// and nothing else — no extra lines, no extra text. The writer appends a
+// single trailing newline after the line, as the entry file format expects.
 // Deterministic: no input, no randomness, no network, no clock. Exit 0.
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
